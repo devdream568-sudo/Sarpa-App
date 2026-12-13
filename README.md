@@ -1,2 +1,17 @@
-# Sarpa-App
-Sarpa is a gamified daily exercise app featuring 15,000 progressive stages, a 10-star reward system, adaptive exercise plans based on daily mood and condition, morning and midday sessions, exercise tracking, and daily progress reports. Designed to encourage consistency and gradual improvement.
+# sarpa
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
